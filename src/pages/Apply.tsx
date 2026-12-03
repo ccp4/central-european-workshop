@@ -3,7 +3,7 @@ import { Heading, Link, List } from "../components/Elements";
 export function Apply() {
   return (
     <main className="m-auto flex max-w-7xl flex-col gap-4">
-      <Heading text="Registration" />
+      <Heading text="Application" />
       <p>
         The workshop is open to structural biologists from any part of the world who need to develop knowledge and skills
         in macromolecular crystallography and electron cryo-microscopy (cryo-EM), particularly in using software for data processing and analysis.
@@ -41,11 +41,11 @@ export function Apply() {
         </li>
       </List>
       <p>
-        <b>Registration is closed now - the deadline was Saturday 28th February 2026</b> or when 60 applications have been received.
+        <b>The deadline is 25th January 2027</b>.
       </p>
       <p>
-        Applicants will hear back from the organising committee by Monday 13th
-        March. We will select 30 participants who will be sent more information about the next
+        Applicants will hear back from the organising committee in two weeks' time.
+        We will select 30 participants who will be sent more information about the next
         steps for registration.
       </p>
       <p>
@@ -54,20 +54,22 @@ export function Apply() {
         Also, please let us know if you would be interested in the availability of on-site childcare support while attending the workshop.
       </p>
       <Heading text="Cost" />
-      <p><b>The participant fee is 6000 CZK</b> (approximately 250 EUR).</p>
       <p>
-        It covers accommodation at the venue (from Saturday 25th April to Saturday 2nd May)
-        and all meals during the workshop (from dinner on Sunday 26th April to lunch on Saturday 2nd May),
-        as well as workshop materials. You will share a room with another participant. We do not provide any travel bursaries.
+        <b>The participant fee is 10000 CZK</b> (approximately 400 EUR).<br />
+        <i>If the fee represents a barrier for you to participate, please describe your situation in your motivation letter and we will do our best to assist.</i>
+      </p>
+      <p>
+        The fee covers accommodation at the venue and all meals during the workshop
+        (from dinner on Sunday 2nd May to breakfast on Sunday 9th May).
+        You will share a room with another participant. We do not provide any travel bursaries.
       </p>
       <p>
         Payments will be requested only from the selected participants after acceptance of their application.
-        It will be possible to pay by bank transfer or by credit/debit card.
+        It will be possible to pay by bank transfer, not by credit/debit card.
       </p>
       <p>
         Selected participants will be supported by
-        the <Link href="https://www.iucr.org" text="International Union of Crystallography" newTab={true} />{" "}
-        and the <Link href="https://ecanews.org" text="European Crystallographic Association" newTab={true} />.
+        the <Link href="https://ecanews.org" text="European Crystallographic Association" newTab={true} />.
       </p>
   
     </main>
