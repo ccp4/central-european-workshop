@@ -34,32 +34,23 @@ export function Location() {
         The nearest airport is Václav Havel Airport Prague (PRG).
       </p>
       <p>
-        Please make sure that you are travelling to the correct Nové Hrady (South Bohemia, district České Budějovice) as there are multiple places with this name in Czechia.
+        Please make sure that you are travelling to the correct Nové Hrady (South Bohemia, district České Budějovice) 
+        as there are multiple places with this name in Czechia.
         There are limited services to the Nové Hrady venue.
-        Thus, we will also provide accommodation at venue from Saturday 25th April on demand.
-        Please make sure that you arrive at the venue in time so we all can start with the programme on Sunday 26th April at 17:15.
       </p>
       <p>
-        These are the recommended services of public transport on how to get to the venue from Prague:
+        In February, we will list recommended services of public transport on how to get to the venue from Prague.
         You can go by train from the Prague main train station (Praha hl.n.) to České Budějovice.
         Here, you can change to a local train (direction České Velenice) and go to the Nové Hrady train station (Nové Hrady, žel.st.).
         Note that that train station is quite far from the venue itself so continue by local bus to the Nové Hrady bus station (Nové Hrady, autobusové nádraží).
         You can buy tickets for the local bus at the driver.
       </p>
-      <div className="justify-center gap-4 mx-auto">
-        <img
-          src={`${import.meta.env.BASE_URL}/travel_idos.png`}
-          className="min-h-40 max-w-full object-cover mx-auto"
-          width="100%"
-          height="100%"
-        />
-      </div>
       <p>
         In case you chose alternative services, 
         please note that the transfer between the train and bus stations in České Budějovice 
         takes some time as the buses depart from the roof of the Mercury shopping centre located close to the train station.
       </p>
-      <p>Another option could be to use Brno or Vienna airports. There are direct train services from Vienna to České Velenice, we may be able to pick you up there - but it is not a preferred option and firstly contact us please.</p>
+      <p>Another option could be to use Brno or Vienna airports. There are direct train services from Vienna to České Velenice, we may be able to assist in picking you up there - but it is a less preferred option and firstly contact us please.</p>
       <p>
         If you had any question or problem with travelling to the venue, please do not hesitate to <InternalLink to="contact" text="contact the organisers (Martin Malý)" />.
         We are happy to help!
