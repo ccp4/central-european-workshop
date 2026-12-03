@@ -421,8 +421,8 @@ const day7: Day = {
     },
     { title: "Break", time: "15:35", type: "Break" },
     {
-      title: "To be announced",
-      type: "Tutorial",
+      title: "Skit / Besídka",
+      type: "Other",
       time: "16:00",
       speakers: [],
     },
