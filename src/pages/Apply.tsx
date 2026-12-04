@@ -56,7 +56,9 @@ export function Apply() {
       <Heading text="Cost" />
       <p>
         <b>The participant fee is 10000 CZK</b> (approximately 400 EUR).<br />
-        <i>If the fee represents a barrier for you to participate, please describe your situation in your motivation letter and we will do our best to assist.</i>
+        <i>If the fee would prevent you from participating, please describe your situation in your motivation letter.
+          We may be able to offer a reduced fee in certain cases, thanks to financial support from
+          the <Link href="https://ecanews.org" text="European Crystallographic Association" newTab={true} />.</i>
       </p>
       <p>
         The fee covers accommodation at the venue and all meals during the workshop
@@ -66,10 +68,6 @@ export function Apply() {
       <p>
         Payments will be requested only from the selected participants after acceptance of their application.
         It will be possible to pay by bank transfer, not by credit/debit card.
-      </p>
-      <p>
-        Selected participants will be supported by
-        the <Link href="https://ecanews.org" text="European Crystallographic Association" newTab={true} />.
       </p>
   
     </main>
