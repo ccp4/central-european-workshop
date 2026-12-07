@@ -70,8 +70,6 @@ export const andrey_lebedev: Person = {
     "Molecular Replacement",
     "Refinement",
   ],
-  homepage:
-    "https://www.rc-harwell.ac.uk/who-we-are/researchers/andrey-lebedev",
 };
 
 /*{
@@ -79,8 +77,6 @@ export const eugene_krissinel: Person = {
   name: "Eugene Krissinel",
   email: "eugene.krissinel@stfc.ac.uk",
   photo: "eugene_krissinel.jpg",
-  homepage:
-    "https://www.rc-harwell.ac.uk/who-we-are/group-leaders/eugene-krissinel",
   tags: ["CCP4", "Graphical Interfaces", "Python"],
 };
 }*/
@@ -98,8 +94,6 @@ export const david_waterman: Person = {
   name: "David Waterman",
   photo: "david_waterman.jpg",
   tags: ["CCP4", "Data Processing", "Python"],
-  homepage:
-    "https://www.rc-harwell.ac.uk/who-we-are/researchers/david-waterman",
 };
 
 export const lucy_schofield: Person = {
@@ -136,12 +130,14 @@ export const jan_dohnalek: Person = {
   name: "Jan Dohnálek",
   photo: "jan_dohnalek.jpg",
   tags: ["Data Processing", "Refinement", "Validation"],
+  homepage: "https://sites.google.com/site/pragueprotein",
 };
 
 export const petr_kolenko: Person = {
   name: "Petr Kolenko",
   photo: "petr_kolenko.png",
   tags: ["Data Processing", "Refinement", "Validation"],
+  homepage: "https://kmlinux.fjfi.cvut.cz/~kolenpe1",
 };
 
 export const martin_maly: Person = {
@@ -163,7 +159,6 @@ export const maria_fando: Person = {
   email: "maria.fando@stfc.ac.uk",
   photo: "maria_fando.png",
   tags: ["CCP4", "Organiser", "Graphical Interfaces", "Molecular Replacement", "Python"],
-  homepage: "https://www.rc-harwell.ac.uk/who-we-are/researchers/maria-fando",
 };
 
 export const agnel_joseph: Person = {
