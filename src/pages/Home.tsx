@@ -29,19 +29,12 @@ export function Home() {
       <p>
         <b>The deadline for <InternalLink to="apply" text="applications" /> is 25th January 2027. </b>
         Please see the{" "}
-        <InternalLink to="apply" text="registration page" /> for more details.
+        <InternalLink to="apply" text="application page" /> for more details.
       </p>
       <p>We look forward to welcoming you in Czechia this spring!</p>
       <p>
         The workshop will be based at the <InternalLink to="location"
         text="Nové Hrady Castle" /> in South Bohemia in Czechia.
-      </p>
-      <p>
-        Website for the previous edition in 2026 is available at{" "}
-        <Link
-          href="https://ccp4.github.io/central-european-workshop-2026"
-          text="https://ccp4.github.io/central-european-workshop-2026"
-        />.
       </p>
       <div className="grid gap-4 sm:grid-cols-3">
         <img
@@ -60,6 +53,13 @@ export function Home() {
           className="mx-auto h-64 w-full rounded-lg object-cover shadow-sm"
         />
       </div>
+      <p>
+        Website for the previous edition in 2026 is available at{" "}
+        <Link
+          href="https://ccp4.github.io/central-european-workshop-2026"
+          text="https://ccp4.github.io/central-european-workshop-2026"
+        />.
+      </p>
     </main>
   );
 }

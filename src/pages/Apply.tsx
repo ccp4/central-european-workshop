@@ -6,17 +6,13 @@ export function Apply() {
       <Heading text="Application" />
       <p>
         The workshop is open to structural biologists from any part of the world who need to develop knowledge and skills
-        in macromolecular crystallography and electron cryo-microscopy (cryo-EM), particularly in using software for data processing and analysis.
-      </p>
-      <p>
-        {/*<!-- The programme is suitable for beginners in the field as well as for experienced users who can
-        gain from the opportunity to discuss problems with the experts in person. --> */}
+        in macromolecular crystallography and electron cryo-microscopy (cryo-EM), particularly in using software for data processing and analysis. 
         The workshop is mainly intended for
         PhD students and early career researchers in the structural biology field.
         Nevertheless, researchers at any career stage are welcome to apply.
       </p>
       <p>
-        Please send your application to{" "}
+        To apply, please send your application to{" "}
         <Link
           href="mailto:ccp4workshop@mrclmb.ac.uk"
           text="ccp4workshop@mrclmb.ac.uk"
@@ -40,6 +36,9 @@ export function Apply() {
           before the registration deadline to confirm their support for your application.
         </li>
       </List>
+      <p>
+        You will receive a confirmation email once we have received your application.
+      </p>
       <p>
         <b>The deadline is 25th January 2027</b>.
       </p>
@@ -66,7 +65,7 @@ export function Apply() {
         You will share a room with another participant. We do not provide any travel bursaries.
       </p>
       <p>
-        Payments will be requested only from the selected participants after acceptance of their application.
+        Payments will be requested only from the selected participants after acceptance of their applications.
         It will be possible to pay by bank transfer, not by credit/debit card.
       </p>
   
